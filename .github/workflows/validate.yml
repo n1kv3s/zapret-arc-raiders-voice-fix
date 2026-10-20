@@ -1,0 +1,39 @@
+name: Validate strategies
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      ZAPRET_SOURCE_ZIP: ${{ github.workspace }}/.cache/upstream.zip
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.11'
+      - name: Download and verify pinned upstream ZIP
+        run: python scripts/fetch_source.py
+      - name: Regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild without changes
+        run: python scripts/build.py .cache/upstream.zip
+      - name: Validate against original source
+        run: python scripts/validate.py --source .cache/upstream.zip
+      - name: Exercise real argument parser only (no service or driver execution)
+        if: runner.os == 'Windows'
+        run: python tests/check_windows_parser.py
+      - name: Build reproducible release ZIP
+        run: python scripts/package.py
