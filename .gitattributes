@@ -1,4 +1,0 @@
-* text=auto eol=lf
-*.bat -text whitespace=cr-at-eol
-*.zip binary
-licenses/* -whitespace
