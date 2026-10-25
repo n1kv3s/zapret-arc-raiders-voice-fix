@@ -8,7 +8,7 @@
   [Исходный docs/LICENSE.txt](https://github.com/bol-van/zapret/blob/c4d0b1990129dce2b28095277173ee0d7702d304/docs/LICENSE.txt)
   сохранён без изменений в `licenses/zapret-LICENSE.txt`.
 - Изменения дополнения, генератор и документация: **n1kv3s**, 2026,
-  подготовлены с помощью ChatGPT (OpenAI). Условия MIT — в `LICENSE`.
+  подготовлены с помощью ChatGPT. Условия MIT — в `LICENSE`.
 
 Уведомления об авторских правах bol-van и Flowseal и текст разрешения MIT
 сохранены. Исходные BAT не содержат отдельных заголовков copyright.
