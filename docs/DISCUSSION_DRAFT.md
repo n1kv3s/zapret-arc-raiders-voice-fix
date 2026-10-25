@@ -13,11 +13,11 @@ TCP/443 для `rtcp.on.epicgames.com`: `multisplit`, `split-pos=1`.
 Game Filter/IPSet автоматически не включаются.
 
 Лично проверял только ALT11 EMBARK: голос ARC Raiders заработал,
-YouTube работает, Discord подключается. Остальные 21 стратегия и THE FINALS
-требуют проверки. Универсальную работу не обещаю.
+YouTube работает, Discord подключается. THE FINALS у меня тоже работает.
+Остальные 21 стратегия требуют проверки. Универсальную работу не обещаю.
 
 Исходники: https://github.com/n1kv3s/zapret-arc-raiders-voice-fix
-ZIP и короткая инструкция: https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/releases
+ZIP: https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/archive/refs/heads/main.zip
 
 Подготовлено с помощью ChatGPT. Это отдельное любительское дополнение,
 не официальный фикс Flowseal.

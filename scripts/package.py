@@ -20,18 +20,15 @@ def release_bytes():
     files = {output_name(name): ROOT / "strategies" / output_name(name)
              for name in EXPECTED_NAMES}
     files.update({
-        "README.txt": ROOT / "docs/RELEASE_README.txt",
+        "README.md": ROOT / "README.md",
         "LICENSE": ROOT / "LICENSE",
-        "THIRD_PARTY_NOTICES.md": ROOT / "THIRD_PARTY_NOTICES.md",
-        "licenses/Flowseal-LICENSE.txt": ROOT / "licenses/Flowseal-LICENSE.txt",
-        "licenses/zapret-LICENSE.txt": ROOT / "licenses/zapret-LICENSE.txt",
     })
     buffer = io.BytesIO()
     # ZIP_STORED avoids zlib-version-dependent output; this text-only ZIP is small.
     with zipfile.ZipFile(buffer, "w", compression=zipfile.ZIP_STORED) as archive:
         for name, source in sorted(files.items()):
             require(source.is_file() and not source.is_symlink(), "Invalid release input")
-            info = zipfile.ZipInfo(name, date_time=(2026, 10, 20, 0, 0, 0))
+            info = zipfile.ZipInfo(name, date_time=(2026, 10, 25, 0, 0, 0))
             info.create_system = 3
             info.external_attr = 0o100644 << 16
             archive.writestr(info, source.read_bytes())

@@ -32,6 +32,14 @@ jobs:
         run: python scripts/build.py .cache/upstream.zip
       - name: Validate against original source
         run: python scripts/validate.py --source .cache/upstream.zip
+      - name: Check out the user-facing branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: .cache/download
+          persist-credentials: false
+      - name: Validate the downloadable branch against the tested strategies
+        run: python scripts/check_distribution.py --repository .cache/download
       - name: Exercise real argument parser only (no service or driver execution)
         if: runner.os == 'Windows'
         run: python tests/check_windows_parser.py

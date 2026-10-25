@@ -1,28 +1,25 @@
-# Zapret ARC Raiders Voice Fix
+# Zapret ARC Raiders & THE FINALS Voice Fix
 
-Небольшое неофициальное дополнение к [Flowseal Zapret 1.10.4](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/1.10.4) для голосового чата **ARC Raiders**. В комплекте 22 копии исходных стратегий с суффиксом `EMBARK`: в каждую добавлено одно правило для `rtcp.on.epicgames.com`. Остальные команды сохранены.
+**[Скачать все BAT одним ZIP](https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/archive/refs/heads/main.zip)**
 
-## Как появился
+Неофициальное дополнение к [Flowseal Zapret 1.10.4](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/1.10.4): 22 стратегии с суффиксом `EMBARK` для голосового чата ARC Raiders и THE FINALS.
 
-Я сделал этот фикс для себя с помощью ChatGPT (OpenAI), взяв за основу ALT11. На моём компьютере под Windows голосовой чат ARC Raiders заработал, YouTube работает, Discord подключается. **Лично проверял только ALT11 EMBARK.** Остальные 21 стратегия сгенерирована по тому же принципу и требует проверки. Совместимость с **THE FINALS** предполагается, но не подтверждена.
+## Что проверено
 
-Результат зависит от провайдера, маршрутизации, версии игры и стратегии. Автоматические проверки файлов не подтверждают работу голосового чата.
+Я сделал фикс для себя с помощью ChatGPT (OpenAI). На **ALT11 EMBARK** у меня заработал голос ARC Raiders; YouTube работает, Discord подключается. **THE FINALS тоже работает** — подтверждено мной 25 октября 2026 года. Из комплекта лично проверял только ALT11; остальные 21 стратегия требуют отдельных тестов. Результат зависит от сети и версии игры.
 
-## Установка и возврат
+## Как установить
 
-1. Нужна распакованная сборка [Flowseal Zapret 1.10.4](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/1.10.4) на Windows. Сохраните название текущей стратегии.
-2. Скачайте `zapret-arc-raiders-voice-fix-v0.1.0.zip` из [Releases](https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/releases). Скопируйте **только 22 BAT-файла** в корень Zapret, рядом с `service.bat`. Оригинальные стратегии оставьте на месте.
-3. Откройте `service.bat` от администратора. Если служба уже установлена, выберите **2. Remove Services**, затем **1. Install Service → general (ALT11 EMBARK).bat**.
-4. Выберите **3. Check Status**, затем проверьте голос в ARC Raiders, YouTube и Discord. Статус службы сам по себе не подтверждает работу голоса.
+1. **[Скачайте ZIP](https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/archive/refs/heads/main.zip)** и распакуйте. Перенесите все 22 `.bat` в папку существующего Zapret 1.10.4, рядом с `service.bat`. Оригинальные BAT сохраните.
+2. Откройте `service.bat` от администратора. Если служба уже установлена: **Remove Services → Install Service → general (ALT11 EMBARK).bat**.
+3. Выберите **Check Status**, затем проверьте голос в игре.
 
-Для возврата: **Remove Services → Install Service → прежний оригинальный BAT**. При удалении службы обход временно прекращается. Game Filter и IPSet дополнение автоматически не переключает. ALT5 сохранён с исходным предупреждением автора `NOT RECOMMENDED`.
+**Возврат:** Remove Services → Install Service → прежний оригинальный BAT. При смене службы обход временно прекращается. Game Filter и IPSet автоматически не переключаются. ALT5 оставлен с исходным предупреждением `NOT RECOMMENDED`.
 
-В ZIP нет `winws.exe`, WinDivert и новых загрузчиков. Существующие обращения BAT к `service.bat` сохранены; отключать антивирус для установки дополнения не требуется.
+## Как это работает
 
-## Источники и авторство
+В начало каждой стратегии добавлено отдельное правило для `rtcp.on.epicgames.com` на TCP-порту 443. Режим `multisplit` с `split-pos=1` разделяет данные соединения; это может помочь пройти фильтрацию DPI при подключении голосового сервиса. Все исходные правила Flowseal сохранены. Сам Zapret, `service.bat` и драйверы скачиваются в составе оригинальной сборки.
 
-Основа — [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube), оригинальный движок — [bol-van/zapret](https://github.com/bol-van/zapret). Связанное обсуждение сообщества: [Flowseal #8129](https://github.com/Flowseal/zapret-discord-youtube/discussions/8129). Этот проект использует отдельное узкое правило; решение из обсуждения целиком не переносилось.
+Основа: [Flowseal](https://github.com/Flowseal/zapret-discord-youtube) и [bol-van/zapret](https://github.com/bol-van/zapret). Обсуждение сообщества: [Flowseal #8129](https://github.com/Flowseal/zapret-discord-youtube/discussions/8129).
 
-Модификации, инструменты и документация подготовлены с помощью ChatGPT (OpenAI); практическое тестирование выполнялось автором проекта. Это любительское дополнение, без официального одобрения Flowseal, Embark или OpenAI.
-
-[MIT License](LICENSE) · [Оригинальные лицензионные уведомления](THIRD_PARTY_NOTICES.md) · [Проверки и сборка](docs/TESTING.md)
+[MIT License](LICENSE). Генератор, тесты и подробные документы находятся в ветке [development](https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/tree/development). Автоматические проверки файлов не заменяют игровой тест.
