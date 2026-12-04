@@ -4,13 +4,11 @@
 
 Неофициальное дополнение к [Flowseal Zapret 1.10.4](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/1.10.4): 22 стратегии с суффиксом `EMBARK` для голосового чата ARC Raiders и THE FINALS.
 
-**Комплект рассчитан на 1.10.4.** Совместимость с Zapret 2.0.0 не проверялась.
+**Совместимость: Flowseal Zapret 1.10.4.** В версии 2.0.0 другое ядро и формат BAT. Для неё нужен отдельный комплект.
 
-## Что проверено
+## Какую стратегию выбрать
 
-Я сделал фикс для себя с помощью ChatGPT. В октябре на **ALT11 EMBARK** у меня заработал голос в ARC Raiders. Тогда же я подтвердил, что THE FINALS работает.
-
-**Обновление от 4 декабря 2026.** На Zapret 1.10.4 у меня перестал работать ALT11. Сейчас работает **FAKE TLS AUTO ALT3**. Если у вас тоже работает эта стратегия, из комплекта начните с `general (FAKE TLS AUTO ALT3 EMBARK).bat` и проверьте голос в игре. Вариант с `EMBARK` требует отдельной проверки. Результат зависит от сети и версии игры.
+Начните с варианта `EMBARK` той стратегии, которая работает у вас на 1.10.4. Например, для `FAKE TLS AUTO ALT3` выберите `general (FAKE TLS AUTO ALT3 EMBARK).bat`. Проверьте голос в игре, поскольку результат зависит от сети и стратегии.
 
 ## Как установить
 
@@ -26,4 +24,4 @@
 
 Основа: [Flowseal](https://github.com/Flowseal/zapret-discord-youtube) и [bol-van/zapret](https://github.com/bol-van/zapret).
 
-[MIT License](LICENSE).
+Фикс подготовлен с помощью ChatGPT. [MIT License](LICENSE).
