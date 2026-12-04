@@ -3,14 +3,14 @@
 - Имя: `zapret-arc-raiders-voice-fix`.
 - Владелец: `n1kv3s`.
 - Доступ на этапе подготовки: **Private**.
-- Описание: `Готовые BAT для голосового чата ARC Raiders и THE FINALS. На основе Flowseal Zapret 1.10.4; ALT11 проверен автором.`
+- Описание: `ARC Raiders & THE FINALS Voice Fix для Flowseal Zapret 1.10.4. Готовые BAT со стратегиями EMBARK.`
 - Topics: `zapret`, `arc-raiders`, `voice-chat`, `embark`, `the-finals`,
   `windows`, `dpi`, `experimental`.
 - Первый выпуск: `v0.1.0`, **Prerelease**, до публикации — **Draft**.
 - Текст выпуска: `docs/RELEASE_v0.1.0.md`.
 - Файлы: `dist/zapret-arc-raiders-voice-fix-v0.1.0.zip`, `dist/SHA256SUMS.txt`.
 
-README связывает проект с Flowseal и обсуждением #8129.
+README ссылается на Flowseal. Обратная ссылка предусмотрена в черновике комментария к обсуждению #8129.
 Закрытый проект не является GitHub-форком: публичный upstream не допускает
 закрытого форка. Публичный комментарий и открытие репозитория — отдельный шаг
 после разрешения владельца.

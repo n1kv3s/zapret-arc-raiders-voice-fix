@@ -1,19 +1,20 @@
-# v0.1.0 — экспериментальный фикс голоса ARC Raiders
+# v0.1.0 — голос ARC Raiders и THE FINALS на Zapret 1.10.4
 
 22 EMBARK-копии стратегий для **Flowseal Zapret 1.10.4**. В начало каждой
 добавлено одно правило TCP/443 для `rtcp.on.epicgames.com`:
 `multisplit` с `split-pos=1`. Остальные команды и профили сохранены.
 
-**Проверено автором:** ALT11 EMBARK — голос ARC Raiders работает,
-YouTube работает, Discord подключается. Автор также подтвердил работу THE FINALS
-25 октября 2026 года. Остальные 21 стратегия пока не проверены.
-ALT11 в этом ZIP побайтово совпадает с ранее проверенным BAT.
-ALT5 сохранён с исходным предупреждением `NOT RECOMMENDED`.
+Комплект рассчитан на 1.10.4. Совместимость с Zapret 2.0.0 не проверялась.
+
+В октябре на ALT11 EMBARK автор проверил голос в ARC Raiders и подтвердил работу
+THE FINALS. 4 декабря автор сообщил, что на его 1.10.4 ALT11 перестал работать,
+а FAKE TLS AUTO ALT3 работает. Вариант FAKE TLS AUTO ALT3 EMBARK стоит проверить
+отдельно в игре. ALT5 сохранён с исходным предупреждением `NOT RECOMMENDED`.
 
 Скачайте приложенный `zapret-arc-raiders-voice-fix-v0.1.0.zip` и перенесите
 22 BAT-файла в корень существующего Zapret 1.10.4, рядом с `service.bat`.
 Оригинальные BAT сохраните. Затем от администратора:
-**Remove Services → Install Service → general (ALT11 EMBARK).bat → Check Status**.
+**Remove Services → Install Service → вариант EMBARK рабочей стратегии → Check Status**.
 Проверьте голос в игре. Для отката тем же способом выберите прежнюю стратегию.
 
 В архиве только 22 BAT-файла, README.md и LICENSE с уведомлениями MIT. Game Filter и IPSet

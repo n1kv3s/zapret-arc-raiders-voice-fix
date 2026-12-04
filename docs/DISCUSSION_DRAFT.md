@@ -12,9 +12,11 @@ TCP/443 для `rtcp.on.epicgames.com`: `multisplit`, `split-pos=1`.
 Остальные параметры сохранены; списки, service.bat и бинарники не менял.
 Game Filter/IPSet автоматически не включаются.
 
-Лично проверял только ALT11 EMBARK: голос ARC Raiders заработал,
-YouTube работает, Discord подключается. THE FINALS у меня тоже работает.
-Остальные 21 стратегия требуют проверки. Универсальную работу не обещаю.
+В октябре у меня заработал голос в ARC Raiders на ALT11 EMBARK. Тогда же
+проверил THE FINALS. Сейчас на 1.10.4 у меня работает FAKE TLS AUTO ALT3,
+а ALT11 перестал работать. Если у вас тоже работает FAKE TLS AUTO ALT3,
+попробуйте его вариант с EMBARK и проверьте голос в игре.
+Комплект рассчитан на 1.10.4. Совместимость с 2.0.0 пока не проверял.
 
 Исходники: https://github.com/n1kv3s/zapret-arc-raiders-voice-fix
 ZIP: https://github.com/n1kv3s/zapret-arc-raiders-voice-fix/archive/refs/heads/main.zip
