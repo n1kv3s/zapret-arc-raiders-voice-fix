@@ -45,3 +45,19 @@ jobs:
         run: python tests/check_windows_parser.py
       - name: Build reproducible release ZIP
         run: python scripts/package.py
+  validate-flowseal-2:
+    if: github.ref == 'refs/heads/development'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: flowseal-2.0.0
+          path: .cache/flowseal-2.0.0
+          persist-credentials: false
+      - name: Download the official Flowseal 2.0.0 ZIP
+        run: curl --fail --silent --show-error --location --retry 3 --output .cache/upstream-2.0.0.zip https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.zip
+      - name: Verify the upstream checksum and all 24 release BAT files
+        run: python3 scripts/build_flowseal2.py .cache/upstream-2.0.0.zip --check-git .cache/flowseal-2.0.0 --output dist/flowseal-2.0.0
