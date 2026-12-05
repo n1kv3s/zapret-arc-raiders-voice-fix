@@ -3,7 +3,7 @@
 - Имя: `zapret-arc-raiders-voice-fix`.
 - Владелец: `n1kv3s`.
 - Доступ на этапе подготовки: **Private**.
-- Описание: `ARC Raiders & THE FINALS Voice Fix для Flowseal Zapret 1.10.4. Готовые BAT со стратегиями EMBARK.`
+- Описание: `24 BAT-файла для голосового чата в ARC Raiders и THE FINALS на Flowseal Zapret 2.0.0.`
 - Topics: `zapret`, `arc-raiders`, `voice-chat`, `embark`, `the-finals`,
   `windows`, `dpi`, `experimental`.
 - Первый выпуск: `v0.1.0`, **Prerelease**, до публикации — **Draft**.
